@@ -6,9 +6,9 @@ After that comes the age, when packaging machines were developed that eased the 
 
 Every manufacturing company has one major and common aim, which is to offer the best products to its customers, which can be fulfilled only by manufacturing quality products and pack them using packaging machines. There are a lot of benefits of automating the packaging process and the major ones are:
 
-Increase  Productivity
-Reduce Wastage
-Saves Time
-Reduce Labour Costs
+* Increase  Productivity
+* Reduce Wastage
+* Saves Time
+* Reduce Labour Costs
 
 When products are packed with the help of machines, there will be no chance of causing any human error. There are a number of retailers both online and offline from where you can make a purchase of these, but you need to do a good research about the reputation of the retailer and machinery that you are going to purchase.
